@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 2,
+  "catalogVersion": "2026.12.30-demo",
+  "metadata": {
+    "catalogId": "clothingapp-demo",
+    "publishedAt": "2026-12-30T00:00:00Z",
+    "publisher": "ClothingApp PoC",
+    "dataClassification": "synthetic"
+  },
+  "brands": [
+    {"brandId": "BR-0001", "displayName": "DemoBrand1"},
+    {"brandId": "BR-0002", "displayName": "DemoBrand2"},
+    {"brandId": "BR-0003", "displayName": "DemoBrand3"}
+  ],
+  "products": [
+    {
+      "productId": "PRD-001", "brandId": "BR-0001", "categoryCode": "tshirt",
+      "recordStatus": "active", "referenceStatus": "known",
+      "name": {"es": "Camiseta básica", "en": "Basic T-shirt"},
+      "presentation": {"description": {"es": "Prenda ficticia de prueba: camiseta básica.", "en": "Fictional demo garment: basic t-shirt."}, "composition": [{"material": "Algodón", "percentage": 100}]},
+      "colorVariants": [{"colorVariantId": "CV-0001", "colorName": "Blanco", "sellableVariants": [{"sellableVariantId": "SV-0001", "size": "S"}, {"sellableVariantId": "SV-0002", "size": "M"}, {"sellableVariantId": "SV-0003", "size": "L"}, {"sellableVariantId": "SV-0004", "size": "XL"}]}],
+      "identifiers": [
+        {"scheme": "gtin", "value": "9520000001018", "target": {"level": "sellableVariant", "id": "SV-0001"}},
+        {"scheme": "gtin", "value": "9520000001025", "target": {"level": "sellableVariant", "id": "SV-0002"}},
+        {"scheme": "internal", "value": "CLAPP-TEST-PRD001-M", "target": {"level": "sellableVariant", "id": "SV-0002"}},
+        {"scheme": "brandReference", "value": "DEMO-001", "brandId": "BR-0001", "target": {"level": "product", "id": "PRD-001"}}
+      ]
+    },
+    {
+      "productId": "PRD-002", "brandId": "BR-0002", "categoryCode": "tshirt",
+      "recordStatus": "active", "referenceStatus": "known",
+      "name": {"es": "Camiseta deportiva", "en": "Sports T-shirt"},
+      "presentation": {"description": {"es": "Prenda ficticia de prueba: camiseta deportiva.", "en": "Fictional demo garment: sports t-shirt."}, "composition": [{"material": "Algodón", "percentage": 100}]},
+      "colorVariants": [{"colorVariantId": "CV-0002", "colorName": "Blanco", "sellableVariants": [{"sellableVariantId": "SV-0005", "size": "S"}, {"sellableVariantId": "SV-0006", "size": "M"}, {"sellableVariantId": "SV-0007", "size": "L"}, {"sellableVariantId": "SV-0008", "size": "XL"}]}],
+      "identifiers": [
+        {"scheme": "gtin", "value": "200000002022", "target": {"level": "sellableVariant", "id": "SV-0006"}},
+        {"scheme": "internal", "value": "CLAPP-TEST-PRD002-M", "target": {"level": "sellableVariant", "id": "SV-0006"}},
+        {"scheme": "brandReference", "value": "DEMO-002", "brandId": "BR-0002", "target": {"level": "product", "id": "PRD-002"}}
+      ]
+    },
+    {
+      "productId": "PRD-003", "brandId": "BR-0003", "categoryCode": "jeans",
+      "recordStatus": "active", "referenceStatus": "known",
+      "name": {"es": "Vaqueros rectos", "en": "Straight jeans"},
+      "presentation": {"description": {"es": "Prenda ficticia de prueba: vaqueros rectos.", "en": "Fictional demo garment: straight jeans."}, "composition": [{"material": "Algodón", "percentage": 100}]},
+      "colorVariants": [{"colorVariantId": "CV-0003", "colorName": "Blanco", "sellableVariants": [{"sellableVariantId": "SV-0009", "size": "S"}, {"sellableVariantId": "SV-0010", "size": "M"}, {"sellableVariantId": "SV-0011", "size": "L"}, {"sellableVariantId": "SV-0012", "size": "XL"}]}],
+      "identifiers": [
+        {"scheme": "gtin", "value": "20003029", "target": {"level": "sellableVariant", "id": "SV-0010"}},
+        {"scheme": "internal", "value": "CLAPP-TEST-PRD003-M", "target": {"level": "sellableVariant", "id": "SV-0010"}},
+        {"scheme": "internal", "value": "CLAPP-TEST-SHARED-JEANS", "target": {"level": "colorVariant", "id": "CV-0003"}},
+        {"scheme": "brandReference", "value": "DEMO-003", "brandId": "BR-0003", "target": {"level": "product", "id": "PRD-003"}}
+      ]
+    },
+    {
+      "productId": "PRD-004", "brandId": "BR-0001", "categoryCode": "jeans",
+      "recordStatus": "active", "referenceStatus": "known",
+      "name": {"es": "Vaqueros ajustados", "en": "Slim jeans"},
+      "presentation": {"description": {"es": "Prenda ficticia de prueba: vaqueros ajustados.", "en": "Fictional demo garment: slim jeans."}, "composition": [{"material": "Algodón", "percentage": 100}]},
+      "colorVariants": [{"colorVariantId": "CV-0004", "colorName": "Blanco", "sellableVariants": [{"sellableVariantId": "SV-0013", "size": "S"}, {"sellableVariantId": "SV-0014", "size": "M"}, {"sellableVariantId": "SV-0015", "size": "L"}, {"sellableVariantId": "SV-0016", "size": "XL"}]}],
+      "identifiers": [
+        {"scheme": "gtin", "value": "9520000004026", "target": {"level": "sellableVariant", "id": "SV-0014"}},
+        {"scheme": "internal", "value": "CLAPP-TEST-PRD004-M", "target": {"level": "sellableVariant", "id": "SV-0014"}},
+        {"scheme": "internal", "value": "CLAPP-TEST-SHARED-JEANS", "target": {"level": "colorVariant", "id": "CV-0004"}},
+        {"scheme": "brandReference", "value": "DEMO-004", "brandId": "BR-0001", "target": {"level": "product", "id": "PRD-004"}}
+      ]
+    },
+    {
+      "productId": "PRD-005", "brandId": "BR-0002", "categoryCode": "shirt",
+      "recordStatus": "active", "referenceStatus": "known",
+      "name": {"es": "Camisa de lino", "en": "Linen shirt"},
+      "presentation": {"description": {"es": "Prenda ficticia de prueba: camisa de lino.", "en": "Fictional demo garment: linen shirt."}, "composition": [{"material": "Algodón", "percentage": 100}]},
+      "colorVariants": [{"colorVariantId": "CV-0005", "colorName": "Blanco", "sellableVariants": [{"sellableVariantId": "SV-0017", "size": "S"}, {"sellableVariantId": "SV-0018", "size": "M"}, {"sellableVariantId": "SV-0019", "size": "L"}, {"sellableVariantId": "SV-0020", "size": "XL"}]}],
+      "identifiers": [
+        {"scheme": "gtin", "value": "9520000005023", "target": {"level": "sellableVariant", "id": "SV-0018"}},
+        {"scheme": "internal", "value": "CLAPP-TEST-PRD005-M", "target": {"level": "sellableVariant", "id": "SV-0018"}},
+        {"scheme": "brandReference", "value": "DEMO-005", "brandId": "BR-0002", "target": {"level": "product", "id": "PRD-005"}}
+      ]
+    },
+    {
+      "productId": "PRD-006", "brandId": "BR-0003", "categoryCode": "shirt",
+      "recordStatus": "active", "referenceStatus": "known",
+      "name": {"es": "Camisa casual", "en": "Casual shirt"},
+      "presentation": {"description": {"es": "Prenda ficticia de prueba: camisa casual.", "en": "Fictional demo garment: casual shirt."}, "composition": [{"material": "Algodón", "percentage": 100}]},
+      "colorVariants": [{"colorVariantId": "CV-0006", "colorName": "Blanco", "sellableVariants": [{"sellableVariantId": "SV-0021", "size": "S"}, {"sellableVariantId": "SV-0022", "size": "M"}, {"sellableVariantId": "SV-0023", "size": "L"}, {"sellableVariantId": "SV-0024", "size": "XL"}]}],
+      "identifiers": [
+        {"scheme": "gtin", "value": "9520000006020", "target": {"level": "sellableVariant", "id": "SV-0022"}},
+        {"scheme": "internal", "value": "CLAPP-TEST-PRD006-M", "target": {"level": "sellableVariant", "id": "SV-0022"}},
+        {"scheme": "brandReference", "value": "DEMO-006", "brandId": "BR-0003", "target": {"level": "product", "id": "PRD-006"}}
+      ]
+    },
+    {
+      "productId": "PRD-007", "brandId": "BR-0001", "categoryCode": "jacket",
+      "recordStatus": "active", "referenceStatus": "known",
+      "name": {"es": "Chaqueta ligera", "en": "Light jacket"},
+      "presentation": {"description": {"es": "Prenda ficticia de prueba: chaqueta ligera.", "en": "Fictional demo garment: light jacket."}, "composition": [{"material": "Algodón", "percentage": 100}]},
+      "colorVariants": [{"colorVariantId": "CV-0007", "colorName": "Blanco", "sellableVariants": [{"sellableVariantId": "SV-0025", "size": "S"}, {"sellableVariantId": "SV-0026", "size": "M"}, {"sellableVariantId": "SV-0027", "size": "L"}, {"sellableVariantId": "SV-0028", "size": "XL"}]}],
+      "identifiers": [
+        {"scheme": "gtin", "value": "9520000007027", "target": {"level": "sellableVariant", "id": "SV-0026"}},
+        {"scheme": "internal", "value": "CLAPP-TEST-PRD007-M", "target": {"level": "sellableVariant", "id": "SV-0026"}},
+        {"scheme": "brandReference", "value": "DEMO-007", "brandId": "BR-0001", "target": {"level": "product", "id": "PRD-007"}}
+      ]
+    },
+    {
+      "productId": "PRD-008", "brandId": "BR-0002", "categoryCode": "jacket",
+      "recordStatus": "active", "referenceStatus": "known",
+      "name": {"es": "Chaqueta urbana", "en": "Urban jacket"},
+      "presentation": {"description": {"es": "Prenda ficticia de prueba: chaqueta urbana.", "en": "Fictional demo garment: urban jacket."}, "composition": [{"material": "Algodón", "percentage": 100}]},
+      "colorVariants": [{"colorVariantId": "CV-0008", "colorName": "Blanco", "sellableVariants": [{"sellableVariantId": "SV-0029", "size": "S"}, {"sellableVariantId": "SV-0030", "size": "M"}, {"sellableVariantId": "SV-0031", "size": "L"}, {"sellableVariantId": "SV-0032", "size": "XL"}]}],
+      "identifiers": [
+        {"scheme": "gtin", "value": "9520000008024", "target": {"level": "sellableVariant", "id": "SV-0030"}},
+        {"scheme": "internal", "value": "CLAPP-TEST-PRD008-M", "target": {"level": "sellableVariant", "id": "SV-0030"}},
+        {"scheme": "brandReference", "value": "DEMO-008", "brandId": "BR-0002", "target": {"level": "product", "id": "PRD-008"}}
+      ]
+    },
+    {
+      "productId": "PRD-009", "brandId": "BR-0003", "categoryCode": "dress",
+      "recordStatus": "active", "referenceStatus": "known",
+      "name": {"es": "Vestido sencillo", "en": "Simple dress"},
+      "presentation": {"description": {"es": "Prenda ficticia de prueba: vestido sencillo.", "en": "Fictional demo garment: simple dress."}, "composition": [{"material": "Algodón", "percentage": 100}]},
+      "colorVariants": [{"colorVariantId": "CV-0009", "colorName": "Blanco", "sellableVariants": [{"sellableVariantId": "SV-0033", "size": "S"}, {"sellableVariantId": "SV-0034", "size": "M"}, {"sellableVariantId": "SV-0035", "size": "L"}, {"sellableVariantId": "SV-0036", "size": "XL"}]}],
+      "identifiers": [
+        {"scheme": "gtin", "value": "9520000009021", "target": {"level": "sellableVariant", "id": "SV-0034"}},
+        {"scheme": "internal", "value": "CLAPP-TEST-PRD009-M", "target": {"level": "sellableVariant", "id": "SV-0034"}},
+        {"scheme": "brandReference", "value": "DEMO-009", "brandId": "BR-0003", "target": {"level": "product", "id": "PRD-009"}}
+      ]
+    },
+    {
+      "productId": "PRD-010", "brandId": "BR-0001", "categoryCode": "dress",
+      "recordStatus": "active", "referenceStatus": "known",
+      "name": {"es": "Vestido de verano", "en": "Summer dress"},
+      "presentation": {"description": {"es": "Prenda ficticia de prueba: vestido de verano.", "en": "Fictional demo garment: summer dress."}, "composition": [{"material": "Algodón", "percentage": 100}]},
+      "colorVariants": [{"colorVariantId": "CV-0010", "colorName": "Blanco", "sellableVariants": [{"sellableVariantId": "SV-0037", "size": "S"}, {"sellableVariantId": "SV-0038", "size": "M"}, {"sellableVariantId": "SV-0039", "size": "L"}, {"sellableVariantId": "SV-0040", "size": "XL"}]}],
+      "identifiers": [
+        {"scheme": "gtin", "value": "9520000010027", "target": {"level": "sellableVariant", "id": "SV-0038"}},
+        {"scheme": "internal", "value": "CLAPP-TEST-PRD010-M", "target": {"level": "sellableVariant", "id": "SV-0038"}},
+        {"scheme": "brandReference", "value": "DEMO-010", "brandId": "BR-0001", "target": {"level": "product", "id": "PRD-010"}}
+      ]
+    }
+  ]
+}
